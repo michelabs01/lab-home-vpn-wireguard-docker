@@ -54,6 +54,39 @@ flowchart LR
 
 ---
 
+
+## ⚡ Quick Start: Replica il Lab da Zero in 3 Minuti
+
+Chiunque può clonare e avviare questo laboratorio su un host Ubuntu/Debian con Docker installato seguendo questi passaggi:
+
+```bash
+# 1. Clona il repository
+git clone https://https://github.com
+cd lab-home-vpn-wireguard-docker
+
+# 2. Genera l'hash bcrypt della tua password Admin (es. LabVpn2026!)
+docker run --rm ghcr.io/wg-easy/wg-easy wgpw 'LabVpn2026!'
+
+# 3. Crea il file .env e imposta il tuo IP locale/pubblico e l'hash
+cp .env.example .env
+# Nota tecnica: in Docker Compose raddoppia i simboli '' nell'hash (es. \$2a\[12\]...)
+nano .env
+
+# 4. Avvia il server VPN in background
+docker compose up -d
+```
+
+### Come Verificare che il Tunnel Funzioni Davvero
+1. **Accesso Web UI:** apri `http://127.0.0.1:51821` sul server (oppure usa `ssh -L 51821:127.0.0.1:51821 utente@ip-server` da remoto).
+2. **Creazione Peer:** clicca su **+ New**, crea un client e scansiona il **QR Code** dall'app ufficiale **WireGuard** (Android/iOS/Desktop).
+3. **Verifica Handshake Crittografico:** attiva il tunnel sul client, genera traffico web e controlla sul server con:
+   ```bash
+   docker exec -it wg-easy wg show
+   ```
+   Se compaiono `latest handshake` e i contatori `transfer: ... received / ... sent`, il tunnel cifrato è attivo e funzionante.
+
+---
+
 ## 🚀 5. Guida Passo-Passo al Deploy
 
 ### Step 1: Clonare il repository
