@@ -1,6 +1,9 @@
 # 🛡️ Lab Tecnico: Home VPN Self-Hosted con WireGuard e Docker
 
-![OS](https://shields.io)
+![OS](https://img.shields.io/badge/OS-Ubuntu_Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VPN](https://img.shields.io/badge/Protocol-WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
+![Security](https://img.shields.io/badge/Hardening-UFW_%26_Least_Privilege-2E7D32?style=for-the-badge)
 ![Docker](https://shields.io)
 ![VPN](https://shields.io)
 ![Security](https://shields.io)
@@ -58,7 +61,7 @@ flowchart LR
 
 ### Step 1: Clonare il repository
 ```bash
-git clone https://github.com
+git clone https://https://github.com
 cd lab-home-vpn-wireguard-docker
 ```
 
