@@ -61,7 +61,7 @@ Chiunque può clonare e avviare questo laboratorio su un host Ubuntu/Debian con 
 
 ```bash
 # 1. Clona il repository
-git clone https://https://github.com
+git clone https://github.com/michelabs01/lab-home-vpn-wireguard-docker.git
 cd lab-home-vpn-wireguard-docker
 
 # 2. Genera l'hash bcrypt della tua password Admin (es. LabVpn2026!)
