@@ -91,7 +91,7 @@ docker compose up -d
 
 ### Step 1: Clonare il repository
 ```bash
-git clone https://https://github.com
+git clone https://github.com/michelabs01/lab-home-vpn-wireguard-docker.git
 cd lab-home-vpn-wireguard-docker
 ```
 
