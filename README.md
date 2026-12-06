@@ -4,9 +4,6 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VPN](https://img.shields.io/badge/Protocol-WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
 ![Security](https://img.shields.io/badge/Hardening-UFW_%26_Least_Privilege-2E7D32?style=for-the-badge)
-![Docker](https://shields.io)
-![VPN](https://shields.io)
-![Security](https://shields.io)
 
 Questo laboratorio pratico mostra come progettare, deployare e mettere in sicurezza una **Home VPN self-hosted** partendo da zero su **Ubuntu Linux** tramite **Docker** e **WireGuard (`wg-easy`)**.
 
